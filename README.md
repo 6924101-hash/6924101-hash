@@ -1,16 +1,53 @@
-## Hi there 👋
+# 📘 README – Perfil del Estudiante
 
-<!--
-**6924101-hash/6924101-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧾 Información General
 
-Here are some ideas to get you started:
+- *Saúl Mateo Requeno Pérez
+- *18 años
+- *3° "B"
+- *Desarrollo de Software
+- *Instituto Nacional Santiago de María 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 Intereses
+
+- Basketball
+- Música
+- Videojuegos
+
+---
+
+## 🧠 Habilidades
+
+- Memorización 
+- Responsabilidad
+- Lógica 
+
+---
+
+## 💻 Conocimientos Técnicos
+
+- Lenguajes de programación: Python (Lógica, GUI), HTML5, CSS3 (Diseño responsivo) y SQL (MySQL, SQL Server).
+- Herramientas tecnológicas: Visual Studio Code, Antigravity, Google Colab, Overleaf (LaTeX), Git/GitHub y manejo de SSMS. 
+- Otros conocimientos: Administración de bases de datos, normalización de datos (DER/MER), desarrollo de componentes web y configuración de hardware/servidores.
+
+---
+
+## 📚 Experiencia Académica
+
+- Sistema de Gestión para Clínica Dental (CDC Dental).
+- Administración de Base de Datos para Clínica Médica.
+
+---
+
+## 🎯 Objetivos Personales
+
+- Especialización técnica.
+- Crecimiento profesional.
+
+---
+
+## 📌 Notas
+
+Actualmente cursando módulos técnicos enfocados en el desarrollo de sistemas. Me apasiona la resolución de problemas a través del código y siempre busco que mis proyectos tengan un equilibrio entre funcionalidad y estética visual.
