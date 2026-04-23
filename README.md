@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/6924101-hash/6924101-hash/blob/main/Banner.png?raw=true" width="95%" />
+</p>
+
 # 📘 README – Perfil del Estudiante
 
 ## 🧾 Información General
